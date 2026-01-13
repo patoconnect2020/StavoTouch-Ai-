@@ -1,0 +1,8 @@
+{
+  "name": "DreamRoom AI",
+  "description": "An interactive room makeover application using Gemini AI to reimagine your living space with various styles and real-time design refinement.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
