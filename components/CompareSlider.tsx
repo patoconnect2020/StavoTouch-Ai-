@@ -23,7 +23,7 @@ const CompareSlider: React.FC<CompareSliderProps> = ({ original, modified }) => 
     e.stopPropagation();
     const link = document.createElement('a');
     link.href = modified;
-    link.download = `dreamroom-redesign-${Date.now()}.png`;
+    link.download = `stavotouch-redesign-${Date.now()}.png`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -54,8 +54,8 @@ const CompareSlider: React.FC<CompareSliderProps> = ({ original, modified }) => 
       if (navigator.share && navigator.canShare && navigator.canShare({ files })) {
         await navigator.share({
           files: files,
-          title: 'My DreamRoom Makeover',
-          text: 'Check out how I reimagined my space with DreamRoom AI!',
+          title: 'My StavoTouch Makeover',
+          text: 'Check out how I reimagined my space with StavoTouch Ai!',
         });
       } else {
         alert("Native sharing is not supported on this browser. You can save the images manually to share them.");
@@ -126,7 +126,7 @@ const CompareSlider: React.FC<CompareSliderProps> = ({ original, modified }) => 
           )}
         </button>
         <div className="bg-white/90 text-slate-900 px-3 py-1.5 rounded-full text-xs font-bold backdrop-blur-sm shadow-sm">
-          AI Redesign
+          Ai Redesign
         </div>
       </div>
 
